@@ -1,0 +1,12 @@
+# Ignore compiled Java class files (Bytecode)
+bin/
+*.class
+
+# Ignore sensitive database configuration (credentials)
+db.properties
+
+# Ignore log files generated during runtime
+*.log
+
+# Ignore VS Code workspace configurations
+.vscode/
